@@ -1,2 +1,2 @@
 # ipt2-collaboration-practical
-with dawgs alquien , arnel, and rowell
+with dawgs(iro) alquien , arnel, and rowell
